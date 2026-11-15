@@ -30,7 +30,6 @@ export interface TextPathElementProps extends GlobalAttributes {
   /**
    * `path` is an attribute of the [`textPath`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/textPath) element.
    * @see <https://developer.mozilla.org/docs/Web/SVG/Reference/Element/textPath#path>
-   * @experimental
    */
   path?: string | undefined;
   /**
