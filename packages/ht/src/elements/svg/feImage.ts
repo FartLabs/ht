@@ -33,6 +33,11 @@ export interface FeImageElementProps extends GlobalAttributes {
    * @see <https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feImage#preserveAspectRatio>
    */
   preserveAspectRatio?: string | undefined;
+  /**
+   * `referrerpolicy` is an attribute of the [`feImage`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feImage) element.
+   * @see <https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feImage#referrerpolicy>
+   */
+  referrerpolicy?: string | undefined;
 }
 
 /**

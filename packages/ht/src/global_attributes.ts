@@ -51,15 +51,9 @@ export interface GlobalAttributes extends DataAttributes {
   focusgroup?: string | undefined;
   /** @experimental */
   focusgroupstart?: string | undefined;
-  /**
-   * @see <https://developer.mozilla.org/docs/Web/HTML/Reference/Global_attributes/headingoffset>
-   * @experimental
-   */
+  /** @see <https://developer.mozilla.org/docs/Web/HTML/Reference/Global_attributes/headingoffset> */
   headingoffset?: string | undefined;
-  /**
-   * @see <https://developer.mozilla.org/docs/Web/HTML/Reference/Global_attributes/headingreset>
-   * @experimental
-   */
+  /** @see <https://developer.mozilla.org/docs/Web/HTML/Reference/Global_attributes/headingreset> */
   headingreset?: string | undefined;
   /** @see <https://developer.mozilla.org/docs/Web/HTML/Reference/Global_attributes/hidden> */
   hidden?: string | boolean | undefined;

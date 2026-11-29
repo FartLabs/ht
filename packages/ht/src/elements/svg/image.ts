@@ -44,6 +44,11 @@ export interface ImageElementProps extends GlobalAttributes {
    */
   preserveAspectRatio?: string | undefined;
   /**
+   * `referrerpolicy` is an attribute of the [`image`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/image) element.
+   * @see <https://developer.mozilla.org/docs/Web/SVG/Reference/Element/image#referrerpolicy>
+   */
+  referrerpolicy?: string | undefined;
+  /**
    * `systemLanguage` is an attribute of the [`image`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/image) element.
    * @see <https://developer.mozilla.org/docs/Web/SVG/Reference/Element/image#systemLanguage>
    */

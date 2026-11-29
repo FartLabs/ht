@@ -33,6 +33,11 @@ export interface ScriptElementProps extends GlobalAttributes {
    */
   href?: string | undefined;
   /**
+   * `referrerpolicy` is an attribute of the [`script`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/script) element.
+   * @see <https://developer.mozilla.org/docs/Web/SVG/Reference/Element/script#referrerpolicy>
+   */
+  referrerpolicy?: string | undefined;
+  /**
    * `type` is an attribute of the [`script`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/script) element.
    * @see <https://developer.mozilla.org/docs/Web/SVG/Reference/Element/script#type>
    */
