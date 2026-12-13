@@ -40,6 +40,7 @@ export interface FeConvolveMatrixElementProps extends GlobalAttributes {
   /**
    * `kernelUnitLength` is an attribute of the [`feConvolveMatrix`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feConvolveMatrix) element.
    * @see <https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feConvolveMatrix#kernelUnitLength>
+   * @deprecated
    */
   kernelUnitLength?: string | undefined;
   /**

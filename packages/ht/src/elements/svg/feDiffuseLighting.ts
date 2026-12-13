@@ -25,6 +25,7 @@ export interface FeDiffuseLightingElementProps extends GlobalAttributes {
   /**
    * `kernelUnitLength` is an attribute of the [`feDiffuseLighting`](https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feDiffuseLighting) element.
    * @see <https://developer.mozilla.org/docs/Web/SVG/Reference/Element/feDiffuseLighting#kernelUnitLength>
+   * @deprecated
    */
   kernelUnitLength?: string | undefined;
   /**
