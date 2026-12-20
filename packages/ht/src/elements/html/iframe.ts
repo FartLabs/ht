@@ -41,6 +41,12 @@ export interface IframeElementProps extends GlobalAttributes {
    */
   browsingtopics?: string | undefined;
   /**
+   * `connectionAllowlist` is an attribute of the [`iframe`](https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/iframe) element.
+   * @see <https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/iframe#connectionAllowlist>
+   * @experimental
+   */
+  connectionAllowlist?: string | undefined;
+  /**
    * `credentialless` is an attribute of the [`iframe`](https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/iframe) element.
    * @see <https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/iframe#credentialless>
    * @experimental

@@ -9,7 +9,8 @@ import { renderElement } from "../../render.ts";
 export type { InstallElementProps };
 
 /**
- * INSTALL renders the [`install`](undefined) element.
+ * INSTALL renders the [`install`](https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/install) element.
+ * @see <https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/install>
  * @experimental
  */
 export function INSTALL(

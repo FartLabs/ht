@@ -8,26 +8,28 @@ import type { AnyProps } from "../../render.ts";
 import { renderElement } from "../../render.ts";
 
 /**
- * InstallElementProps are the props for the [`install`](undefined) element.
+ * InstallElementProps are the props for the [`install`](https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/install) element.
+ * @see <https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/install>
  * @experimental
  */
 export interface InstallElementProps extends GlobalAttributes {
   /**
-   * `manifest` is an attribute of the [`install`](undefined) element.
-   * @see <undefined#manifest>
+   * `manifest` is an attribute of the [`install`](https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/install) element.
+   * @see <https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/install#manifest>
    * @experimental
    */
   manifest?: string | undefined;
   /**
-   * `manifestId` is an attribute of the [`install`](undefined) element.
-   * @see <undefined#manifestId>
+   * `manifestId` is an attribute of the [`install`](https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/install) element.
+   * @see <https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/install#manifestId>
    * @experimental
    */
   manifestId?: string | undefined;
 }
 
 /**
- * install renders the [`install`](undefined) element.
+ * install renders the [`install`](https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/install) element.
+ * @see <https://developer.mozilla.org/docs/Web/HTML/Reference/Elements/install>
  * @experimental
  */
 export function install(
